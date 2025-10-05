@@ -1,0 +1,14 @@
+langchain==0.2.11
+langchain-community==0.2.10
+
+langchain-huggingface==0.0.3
+huggingface-hub==0.24.1
+langchain-chroma==0.1.2
+pypdf==4.3.1
+sentence-transformers==3.0.1
+chromadb==0.5.4
+groq
+langchain-groq
+pypdf
+sentence-transformers
+chromadb
